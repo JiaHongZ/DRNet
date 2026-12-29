@@ -1,4 +1,15 @@
 # DRNet
+
+## Research discovery and citation
+
+DRNet studies deep residual blocks for image denoising across Gaussian and other noise settings. The repository provides training and evaluation scripts and model-download instructions.
+
+**Research topics:** image denoising; deep residual blocks; Gaussian noise; Poisson noise; salt-and-pepper noise; real image denoising.
+
+- [Author's publication index](https://jiahongz.github.io/research-papers.html)
+- [Google Scholar author profile](https://scholar.google.com/citations?user=U70GGSgAAAAJ&hl=en)
+
+For academic use, please cite the original paper named above. Follow the journal or conference record for the official citation metadata; this README does not claim that linked datasets or model files are hosted on GitHub.
 This code is a implement of the paper "DRNet: A Deep Neuron Network With Multi-layer Residual Blocks Improves Image Denoising". 
 
 This code is modified by https://github.com/cszn/KAIR.
