@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If using this code for published research, please cite the associated scholarly publication."
+type: software
+title: "DRNet research implementation"
+repository-code: "https://github.com/JiaHongZ/DRNet"
+preferred-citation:
+  type: article
+  title: "DRNet: A Deep Neural Network With Multi-Layer Residual Blocks Improves Image Denoising"
+  authors:
+    - family-names: "Zhang"
+      given-names: "Jiahong"
+    - family-names: "Zhu"
+      given-names: "Yonggui"
+    - family-names: "Li"
+      given-names: "Wenyi"
+    - family-names: "Fu"
+      given-names: "Wenlong"
+    - family-names: "Cao"
+      given-names: "Lihong"
+  year: 2021
+  journal: "IEEE Access"
+  doi: "10.1109/ACCESS.2021.3084951"
+  url: "https://doi.org/10.1109/ACCESS.2021.3084951"
